@@ -8,7 +8,19 @@
 
 # ReplaceRepair
 
-A library allowing you to change the repair skill of pilots or mechs, or other conditions of your choosing. Fetch the library with the function `require`, and use the method`addSkill` to add custom repair skills.
+A library allowing you to change the repair skill of pilots or mechs, or other conditions of your choosing.
+
+## How to add the library to your mod:
+
+* See [Creating-Mods](https://github.com/kartoFlane/ITB-ModLoader/wiki/Creating-Mods) for details on how to create mods.
+* Download the latest release of [this library](../releases/latest).
+* Unzip the content into your mod's `scripts` folder.
+* In the `init` function in your mod's `init.lua`, initialize the library with either of the following lines. `1` will only initialize the library, while `2` will both initialize it and give you a library object you can use to call the library functions with. The library object can be fetched in this way several times without issue.
+	1. `require(self.scriptPath.."replaceRepair/replaceRepair")`
+	2. `local replaceRepair = require(self.scriptPath.."replaceRepair/replaceRepair")`
+
+## How to use the library to add custom repair skills:
+* After the library has been initialized in your mod, you can access the library's functions with your reference to the library object. See [addSkill](#addSkill) for more details.
 
 &nbsp;
 
